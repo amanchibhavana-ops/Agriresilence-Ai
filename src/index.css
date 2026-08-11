@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom glassmorphism & subtle animation helper styles */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.agri-gradient {
+  background: linear-gradient(135deg, #052e16 0%, #166534 50%, #15803d 100%);
+}
+
+.agri-gradient-light {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
